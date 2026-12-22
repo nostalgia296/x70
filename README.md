@@ -1,4 +1,4 @@
-6.1.157-android14-11-g8ad5c88ab453
+Honor x70 magicOS11.0.0.112/125
 
 # Thanks
 

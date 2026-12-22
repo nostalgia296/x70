@@ -335,6 +335,24 @@ pub fn setSingleCpu(cpu: u32) bool {
     return schedSetAffinity(0, &mask);
 }
 
+const Sigevent = extern struct {
+    value: usize,
+    signo: c_int,
+    notify: c_int,
+    pad: [48]u8,
+};
+
+pub fn timerKick() c_int {
+    var sev = std.mem.zeroes(Sigevent);
+    sev.notify = 1; // SIGEV_NONE
+    var tid: u64 = 0;
+    const r = linux.syscall3(.timer_create, CLOCK_MONOTONIC, @intFromPtr(&sev), @intFromPtr(&tid));
+    const d = decodeSys(r);
+    if (d.err != 0) return d.err;
+    _ = linux.syscall1(.timer_delete, @intCast(tid));
+    return 0;
+}
+
 pub fn kernelRelease(out: *[128]u8) []const u8 {
     var u: Utsname = undefined;
     if (c.uname(&u) != 0) return out[0..0];
