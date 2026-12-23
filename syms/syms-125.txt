@@ -242,3 +242,17 @@ up_read 0xffffffc008241724
 up_write 0xffffffc0082418d8
 vmalloc 0xffffffc00818fa44
 init_cred 0xffffffc00a0d1d00
+
+# Symbols required by the current 125 module but absent from the original
+# syms-125 subset. Addresses are filled from syms-112; surrounding anchors
+# and 241/244 shared symbols match between the two builds.
+__tracepoint_sys_exit 0xffffffc00a572300
+do_syslog 0xffffffc008582844
+install_session_keyring_to_cred 0xffffffc008ad65bc
+kthread_create_on_node 0xffffffc0082c9244
+mnt_drop_write 0xffffffc0081c44fc
+mnt_want_write 0xffffffc0081c411c
+param_ops_string 0xffffffc0090cbf08
+vfree 0xffffffc0080535c0
+vzalloc 0xffffffc00818faf0
+wake_up_process 0xffffffc0080463c8
