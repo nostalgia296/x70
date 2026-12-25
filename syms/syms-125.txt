@@ -242,10 +242,6 @@ up_read 0xffffffc008241724
 up_write 0xffffffc0082418d8
 vmalloc 0xffffffc00818fa44
 init_cred 0xffffffc00a0d1d00
-
-# Symbols required by the current 125 module but absent from the original
-# syms-125 subset. Addresses are filled from syms-112; surrounding anchors
-# and 241/244 shared symbols match between the two builds.
 __tracepoint_sys_exit 0xffffffc00a572300
 do_syslog 0xffffffc008582844
 install_session_keyring_to_cred 0xffffffc008ad65bc
@@ -256,3 +252,21 @@ param_ops_string 0xffffffc0090cbf08
 vfree 0xffffffc0080535c0
 vzalloc 0xffffffc00818faf0
 wake_up_process 0xffffffc0080463c8
+capable 0xffffffc0080bd57c
+full_name_hash 0xffffffc008080504
+hex_to_bin 0xffffffc008b4eb48
+memchr_inv 0xffffffc00801fd40
+down_read_trylock 0xffffffc008241200
+dentry_path_raw 0xffffffc00825ed90
+pid_task 0xffffffc0080bbb04
+put_pid 0xffffffc0080bba18
+get_task_pid 0xffffffc0080bbb88
+user_path_at_empty 0xffffffc008083230
+check_zeroed_user 0xffffffc008350740
+putname 0xffffffc00807fc1c
+__audit_openat2_how 0xffffffc00895f7e8
+__fdget_pos 0xffffffc0080aa518
+__f_unlock_pos 0xffffffc0080aa6a4
+d_lookup 0xffffffc00808c45c
+mntget 0xffffffc008088860
+follow_down_one 0xffffffc0085ff89c
