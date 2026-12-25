@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">X70 Root</string>
+
+    <string name="section_environment">Environment</string>
+    <string name="section_config">Configuration</string>
+    <string name="section_options">Exploit options</string>
+    <string name="section_run">Execution</string>
+
+    <string name="shizuku_title">Shizuku service</string>
+    <string name="shizuku_summary_not_running">Shizuku is not running · tap to open</string>
+    <string name="shizuku_summary_pre_v11">Unsupported Shizuku version</string>
+    <string name="shizuku_summary_no_permission">Tap to grant shell permission</string>
+    <string name="shizuku_summary_connected">Connected · tap to refresh</string>
+    <string name="shizuku_summary_connected_uid">Connected · shell UID %1$d</string>
+    <string name="shizuku_summary_connected_identity">Connected · %1$s</string>
+    <string name="shizuku_badge_offline">Offline</string>
+    <string name="shizuku_badge_granted">Granted</string>
+    <string name="shizuku_badge_denied">Denied</string>
+    <string name="open_shizuku_title">Open Shizuku</string>
+    <string name="open_shizuku_summary">Manage the Shizuku service and shell permission</string>
+
+    <string name="device_android">Android %1$s (API %2$d)</string>
+    <string name="device_kernel">Kernel %1$s</string>
+
+    <string name="profile_title">Device profile</string>
+    <string name="profile_112">Honor X70 · MagicOS 11.0.0.112</string>
+    <string name="profile_125">Honor X70 · MagicOS 11.0.0.125</string>
+    <string name="profile_summary">Kernel layout passed to --profile</string>
+
+    <string name="syms_title">Symbol table</string>
+    <string name="syms_112">syms-112.txt</string>
+    <string name="syms_125">syms-125.txt</string>
+    <string name="syms_summary">Kernel symbols passed to --syms</string>
+
+    <string name="leak_mode_title">KASLR leak mode</string>
+    <string name="leak_mode_auto">Auto</string>
+    <string name="leak_mode_uhid">UHID</string>
+    <string name="leak_mode_trace">Trace</string>
+    <string name="leak_mode_summary_auto">Profile default · UHID first, then trace</string>
+    <string name="leak_mode_summary_uhid">Leak the kernel slide through the UHID worker</string>
+    <string name="leak_mode_summary_trace">Leak the kernel slide through kernel trace</string>
+
+    <string name="run_mode_title">Run mode</string>
+    <string name="run_mode_full">Full exploit</string>
+    <string name="run_mode_leak_only">Leak check only</string>
+    <string name="run_mode_patch_only">Patch ksu.ko only</string>
+    <string name="run_mode_summary_full">Leak, elevate to root and load KernelSU</string>
+    <string name="run_mode_summary_leak_only">Stop after leaking the kernel slide (--leak-only)</string>
+    <string name="run_mode_summary_patch_only">Pre-patch ksu.ko only (--patch-only)</string>
+
+    <string name="cpu_title">CPU core</string>
+    <string name="cpu_summary">CPU affinity for the exploit (--cpu)</string>
+
+    <string name="spray_title">Spray count</string>
+    <string name="spray_hint">4096</string>
+    <string name="spray_error">Enter a positive integer</string>
+
+    <string name="spread_title">Spray interval (ms)</string>
+    <string name="spread_hint">300</string>
+    <string name="spread_error">Enter a non-negative integer</string>
+
+    <string name="slide_title">Kernel slide (optional)</string>
+    <string name="slide_hint">0x... (auto)</string>
+    <string name="slide_error">Invalid hexadecimal value</string>
+
+    <string name="run_title">Execution</string>
+    <string name="run_summary_idle">Ready to run</string>
+    <string name="run_summary_need_shizuku">Start Shizuku and grant shell permission</string>
+    <string name="run_summary_need_permission">Grant shell permission in Shizuku</string>
+    <string name="run_summary_stage_preparing">Preparing…</string>
+    <string name="run_summary_stage_connecting">Connecting shell service…</string>
+    <string name="run_summary_stage_pushing">Pushing runtime files…</string>
+    <string name="run_summary_stage_running">Running…</string>
+    <string name="run_summary_succeeded">Completed (exit code %1$d)</string>
+    <string name="run_summary_failed">Failed (exit code %1$d)</string>
+    <string name="run_summary_failed_error">Failed: %1$s</string>
+    <string name="run_summary_stopped">Stopped</string>
+    <string name="run_button_start">Start</string>
+    <string name="run_button_stop">Stop</string>
+
+    <string name="validation_missing_assets">Missing x70-root, profiles or symbol tables in assets</string>
+    <string name="validation_missing_ksu_ko">ksu.ko is missing from assets</string>
+    <string name="validation_missing_ksud">ksud is missing from assets</string>
+
+    <string name="tip_missing_binary_title">Missing x70-root</string>
+    <string name="tip_missing_binary_text">Build the Zig binary and sync it into assets/x70/ with make android-assets.</string>
+    <string name="tip_shizuku_title">Shizuku is not connected</string>
+    <string name="tip_shizuku_text">Start Shizuku, then grant shell permission to run x70-root.</string>
+    <string name="tip_permission_title">Shell permission required</string>
+    <string name="tip_permission_text">Grant Shizuku permission so x70-root can run as shell.</string>
+    <string name="tip_action_open">Open</string>
+    <string name="tip_action_grant">Grant</string>
+
+    <string name="log_title">Run log</string>
+    <string name="log_summary_empty">No output yet</string>
+    <string name="log_summary_lines">%1$d lines · tap to view</string>
+    <string name="log_empty_title">No log output</string>
+    <string name="log_empty_summary">Start an exploit to see live output here.</string>
+    <string name="action_clear">Clear</string>
+
+    <string name="footer_text">Copyright @ 2026 Lai.</string>
+</resources>

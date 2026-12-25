@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">X70 Root</string>
+
+    <string name="section_environment">环境</string>
+    <string name="section_config">配置</string>
+    <string name="section_options">执行参数</string>
+    <string name="section_run">执行</string>
+
+    <string name="shizuku_title">Shizuku 服务</string>
+    <string name="shizuku_summary_not_running">Shizuku 未运行 · 点击打开</string>
+    <string name="shizuku_summary_pre_v11">Shizuku 版本不受支持</string>
+    <string name="shizuku_summary_no_permission">点击授予 shell 权限</string>
+    <string name="shizuku_summary_connected">已连接 · 点击刷新</string>
+    <string name="shizuku_summary_connected_uid">已连接 · shell UID %1$d</string>
+    <string name="shizuku_summary_connected_identity">已连接 · %1$s</string>
+    <string name="shizuku_badge_offline">未连接</string>
+    <string name="shizuku_badge_granted">已授权</string>
+    <string name="shizuku_badge_denied">未授权</string>
+    <string name="open_shizuku_title">打开 Shizuku</string>
+    <string name="open_shizuku_summary">管理 Shizuku 服务与 shell 授权</string>
+
+    <string name="device_android">Android %1$s（API %2$d）</string>
+    <string name="device_kernel">内核 %1$s</string>
+
+    <string name="profile_title">设备配置</string>
+    <string name="profile_112">荣耀 X70 · MagicOS 11.0.0.112</string>
+    <string name="profile_125">荣耀 X70 · MagicOS 11.0.0.125</string>
+    <string name="profile_summary">传给 --profile 的内核布局配置</string>
+
+    <string name="syms_title">符号表</string>
+    <string name="syms_112">syms-112.txt</string>
+    <string name="syms_125">syms-125.txt</string>
+    <string name="syms_summary">传给 --syms 的内核符号表</string>
+
+    <string name="leak_mode_title">KASLR 泄漏方式</string>
+    <string name="leak_mode_auto">自动</string>
+    <string name="leak_mode_uhid">UHID</string>
+    <string name="leak_mode_trace">Trace</string>
+    <string name="leak_mode_summary_auto">按配置自动选择 · 优先 UHID，失败转 Trace</string>
+    <string name="leak_mode_summary_uhid">通过 UHID worker 泄漏内核偏移</string>
+    <string name="leak_mode_summary_trace">通过内核 Trace 泄漏内核偏移</string>
+
+    <string name="run_mode_title">运行模式</string>
+    <string name="run_mode_full">完整流程</string>
+    <string name="run_mode_leak_only">仅检测泄漏</string>
+    <string name="run_mode_patch_only">仅修补 ksu.ko</string>
+    <string name="run_mode_summary_full">泄漏地址、提权并加载 KernelSU</string>
+    <string name="run_mode_summary_leak_only">只做 KASLR 泄漏后退出（--leak-only）</string>
+    <string name="run_mode_summary_patch_only">只预修补 ksu.ko（--patch-only）</string>
+
+    <string name="cpu_title">CPU 核心</string>
+    <string name="cpu_summary">漏洞利用线程绑定的 CPU（--cpu）</string>
+
+    <string name="spray_title">Spray 次数</string>
+    <string name="spray_hint">4096</string>
+    <string name="spray_error">请输入正整数</string>
+
+    <string name="spread_title">Spray 间隔（ms）</string>
+    <string name="spread_hint">300</string>
+    <string name="spread_error">请输入非负整数</string>
+
+    <string name="slide_title">Kernel 偏移（可选）</string>
+    <string name="slide_hint">0x...（自动）</string>
+    <string name="slide_error">十六进制格式无效</string>
+
+    <string name="run_title">执行控制</string>
+    <string name="run_summary_idle">准备就绪</string>
+    <string name="run_summary_need_shizuku">请启动 Shizuku 并授予 shell 权限</string>
+    <string name="run_summary_need_permission">请在 Shizuku 中授予 shell 权限</string>
+    <string name="run_summary_stage_preparing">正在准备…</string>
+    <string name="run_summary_stage_connecting">正在连接 shell 服务…</string>
+    <string name="run_summary_stage_pushing">正在推送运行文件…</string>
+    <string name="run_summary_stage_running">正在运行…</string>
+    <string name="run_summary_succeeded">已完成（退出码 %1$d）</string>
+    <string name="run_summary_failed">失败（退出码 %1$d）</string>
+    <string name="run_summary_failed_error">失败：%1$s</string>
+    <string name="run_summary_stopped">已停止</string>
+    <string name="run_button_start">开始</string>
+    <string name="run_button_stop">停止</string>
+
+    <string name="validation_missing_assets">assets 中缺少 x70-root、配置或符号表</string>
+    <string name="validation_missing_ksu_ko">assets 中缺少 ksu.ko</string>
+    <string name="validation_missing_ksud">assets 中缺少 ksud</string>
+
+    <string name="tip_missing_binary_title">缺少 x70-root</string>
+    <string name="tip_missing_binary_text">请先编译 Zig 产物，并用 make android-assets 同步到 assets/x70/。</string>
+    <string name="tip_shizuku_title">Shizuku 未连接</string>
+    <string name="tip_shizuku_text">请先启动 Shizuku，再授予 shell 权限运行 x70-root。</string>
+    <string name="tip_permission_title">需要 shell 权限</string>
+    <string name="tip_permission_text">请授予 Shizuku 权限，以便以 shell 身份运行 x70-root。</string>
+    <string name="tip_action_open">打开</string>
+    <string name="tip_action_grant">授权</string>
+
+    <string name="log_title">运行日志</string>
+    <string name="log_summary_empty">暂无输出</string>
+    <string name="log_summary_lines">%1$d 行 · 点击查看</string>
+    <string name="log_empty_title">暂无日志</string>
+    <string name="log_empty_summary">开始执行后，这里会实时显示输出。</string>
+    <string name="action_clear">清空</string>
+
+    <string name="footer_text">Copyright @ 2026 Lai.</string>
+</resources>

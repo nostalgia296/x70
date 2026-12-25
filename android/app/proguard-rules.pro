@@ -1,0 +1,3 @@
+-keep class com.x70.root.ExploitUserService { public <init>(...); }
+-keep interface com.x70.root.IExploitService { *; }
+-keep class com.x70.root.IExploitService$Stub { *; }
