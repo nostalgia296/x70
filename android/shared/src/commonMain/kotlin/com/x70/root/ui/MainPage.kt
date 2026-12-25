@@ -97,7 +97,7 @@ internal fun MainPage(
     }
     val shizukuBadgeColor = when {
         !shizuku.binderAlive -> colors.labelTertiary
-        shizuku.permissionGranted -> colors.success
+        shizuku.permissionGranted -> colors.labelSecondary
         else -> colors.error
     }
 

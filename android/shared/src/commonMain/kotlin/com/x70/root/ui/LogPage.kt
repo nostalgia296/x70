@@ -1,5 +1,6 @@
 package com.x70.root.ui
 
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.text.selection.SelectionContainer
@@ -78,7 +79,14 @@ internal fun LogPage(
             }
         } else {
             item(key = "logs") {
-                Card(modifier = Modifier.padding(horizontal = 16.dp).padding(bottom = 16.dp)) {
+                Card(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 16.dp)
+                        .padding(bottom = 16.dp),
+                    // Card 会按圆角裁剪内容，留出内边距避免日志文字被切角。
+                    insideMargin = PaddingValues(16.dp),
+                ) {
                     SelectionContainer {
                         Text(
                             text = buildLogText(logs, colors),
